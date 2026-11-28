@@ -1,6 +1,6 @@
 # Sezer Fidancı
 
-**Software Engineer & Indie Developer**
+**Software Engineer | Indie Developer | Solopreneur**
 
 Building software, exploring ideas, and turning concepts into products.
 
