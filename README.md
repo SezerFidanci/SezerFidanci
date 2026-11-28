@@ -1,13 +1,19 @@
-# Hi, I'm Sezer 👋
+# Sezer Fidancı
 
-**Software Developer · Turkey 🇹🇷**
+**Software Engineer & Indie Developer**
 
-I build web applications, mobile products, and digital experiences.
+Building software, exploring ideas, and turning concepts into products.
 
-### Tech Stack
+- 💻 Backend & Full-stack Development
+- 🚀 Building independent digital products
+- 🛠️ Working with PHP, Laravel, JavaScript & Python
 
-`PHP` · `Laravel` · `JavaScript` · `Python` · `Vue.js` · `Tailwind CSS`
+**Technologies**
 
-### Connect
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,js,python,vue,tailwind,mysql,postgres,docker,git" />
+</p>
+
+**Find me elsewhere**
 
 [Twitter / X](https://twitter.com/ahmetsezerfdnc) · [Buy Me a Coffee](https://www.buymeacoffee.com/sezer)
