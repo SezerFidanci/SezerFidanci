@@ -17,4 +17,3 @@ Building software, exploring ideas, and turning concepts into products.
 **Find me elsewhere**
 
 [Twitter / X](https://twitter.com/ahmetsezerfdnc) · [Buy Me a Coffee](https://www.buymeacoffee.com/sezer)
-🧗‍♂️😄🤩🤖😛
